@@ -445,7 +445,6 @@ h2 em {
 }
 
 .empty-project {
-    grid-column: 1 / -1;
 
     text-align: center;
     padding: 90px 25px;
