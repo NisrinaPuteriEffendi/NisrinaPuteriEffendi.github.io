@@ -773,3 +773,45 @@ h2 em {
         gap: 18px;
     }
 }
+
+/* =========================================
+   HERO — BALANCED PASTEL GRADIENT
+========================================= */
+
+.hero {
+    background:
+        radial-gradient(
+            ellipse at 15% 20%,
+            rgba(233, 169, 197, 0.42),
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 85% 18%,
+            rgba(248, 231, 165, 0.48),
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 55% 100%,
+            rgba(165, 138, 191, 0.38),
+            transparent 52%
+        ),
+        linear-gradient(
+            120deg,
+            #FCEEF0 0%,
+            #FFF5DF 48%,
+            #F0E8F5 100%
+        );
+}
+
+/* Warna dekorasi */
+.hero-decoration {
+    color: #C6A34D;
+}
+
+.hero-decoration.second {
+    color: #D995B5;
+}
+
+.hero-decoration.third {
+    color: #9274AD;
+}
