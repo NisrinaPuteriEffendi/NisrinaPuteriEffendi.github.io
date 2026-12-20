@@ -1,31 +1,24 @@
+.hero-decoration {
+    position: absolute;
+    top: 18%;
+    right: 15%;
+    color: var(--yellow);
+    font-size: 65px;
+    animation: float 5s ease-in-out infinite;
+}
 
-.hero {
-    min-height: 690px;
-    padding: 120px 10% 100px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    background:
-        radial-gradient(
-            ellipse at 85% 15%,
-            rgba(246, 215, 107, 0.65),
-            transparent 42%
-        ),
-        radial-gradient(
-            ellipse at 65% 75%,
-            rgba(248, 231, 165, 0.55),
-            transparent 45%
-        ),
-        radial-gradient(
-            circle at 5% 90%,
-            rgba(233, 169, 197, 0.18),
-            transparent 35%
-        ),
-        linear-gradient(
-            120deg,
-            #FFF9EF 0%,
-            #FFF5D9 45%,
-            #F8E7A5 100%
-        );
-    overflow: hidden;
+.hero-decoration.second {
+    top: 60%;
+    right: 8%;
+    color: var(--pink);
+    font-size: 75px;
+    animation-delay: 1s;
+}
+
+.hero-decoration.third {
+    top: 78%;
+    right: 35%;
+    color: var(--lavender);
+    font-size: 35px;
+    animation-delay: 2s;
 }
