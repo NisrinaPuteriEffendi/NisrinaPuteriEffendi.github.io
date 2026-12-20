@@ -699,3 +699,77 @@ h2 em {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* =========================================
+   HERO — CENTERED LAYOUT
+========================================= */
+
+.hero {
+    justify-content: center;
+    text-align: center;
+    min-height: 680px;
+    padding: 100px 7%;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-description {
+    max-width: 600px;
+    margin: 28px auto 0;
+}
+
+.hero-info {
+    justify-content: center;
+    gap: 25px;
+}
+
+.hero-actions {
+    justify-content: center;
+}
+
+.hero-decoration {
+    top: 17%;
+    right: 17%;
+}
+
+.hero-decoration.second {
+    top: 68%;
+    right: 13%;
+}
+
+.hero-decoration.third {
+    top: 75%;
+    right: auto;
+    left: 15%;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .hero {
+        min-height: 620px;
+        padding: 85px 7%;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 12vw, 68px);
+    }
+
+    .hero-info {
+        align-items: center;
+        gap: 12px;
+    }
+
+    .hero-actions {
+        gap: 18px;
+    }
+}
