@@ -1,22 +1,20 @@
 
 /* =========================================
    PERSONAL ACADEMIC PORTFOLIO
-   Minimalist Academic — Cream & Golden
+   Minimalist Pastel Academic
 ========================================= */
 
 :root {
-    --cream: #FFF9EF;
-    --yellow: #F3D477;
-    --butter: #F8E7A5;
-    --gold: #D5B45B;
-
-    --lavender: #A58ABF;
-    --deep-purple: #70518D;
+    --cream: #FFF9F3;
     --pink: #E9A9C5;
-
+    --soft-pink: #F7DDE8;
+    --yellow: #F4D98A;
+    --soft-yellow: #FFF0C9;
+    --lavender: #B49ACB;
+    --deep-purple: #70518D;
     --dark: #342D3A;
-    --muted: #8A8490;
-    --beige: #F5EFE5;
+    --muted: #89818C;
+    --beige: #F6F0E8;
 
     --serif: 'Cormorant Garamond', serif;
     --sans: 'DM Sans', sans-serif;
@@ -48,7 +46,7 @@ a {
 }
 
 ::selection {
-    background: var(--butter);
+    background: var(--soft-pink);
     color: var(--deep-purple);
 }
 
@@ -66,7 +64,7 @@ a {
     align-items: center;
     justify-content: space-between;
 
-    background: rgba(255, 249, 239, 0.96);
+    background: rgba(255, 249, 243, 0.96);
     border-bottom: 1px solid rgba(112, 81, 141, 0.12);
 
     position: sticky;
@@ -84,7 +82,7 @@ a {
 }
 
 .logo span {
-    color: var(--gold);
+    color: var(--yellow);
 }
 
 .nav-links {
@@ -106,10 +104,8 @@ a {
 .nav-button {
     border: 1px solid var(--lavender);
     color: var(--deep-purple);
-
     padding: 11px 20px;
     border-radius: 30px;
-
     font-size: 11px;
     transition: 0.3s ease;
 }
@@ -125,41 +121,48 @@ a {
 ========================================= */
 
 .hero {
-    min-height: 650px;
-    padding: 120px 10% 110px;
+    min-height: 680px;
+    width: 100%;
+    padding: 100px 7%;
 
     display: flex;
     align-items: center;
+    justify-content: center;
 
     position: relative;
     overflow: hidden;
 
+    text-align: center;
+
     background:
         radial-gradient(
-            ellipse at 85% 15%,
-            rgba(243, 212, 119, 0.65),
-            transparent 43%
+            ellipse at 15% 25%,
+            rgba(233, 169, 197, 0.43),
+            transparent 48%
         ),
         radial-gradient(
-            ellipse at 75% 90%,
-            rgba(248, 231, 165, 0.65),
-            transparent 45%
+            ellipse at 85% 20%,
+            rgba(244, 217, 138, 0.43),
+            transparent 48%
         ),
         radial-gradient(
-            circle at 5% 90%,
-            rgba(233, 169, 197, 0.15),
-            transparent 35%
+            ellipse at 52% 100%,
+            rgba(180, 154, 203, 0.40),
+            transparent 53%
         ),
         linear-gradient(
             120deg,
-            #FFF9EF 0%,
-            #FFF5DC 48%,
-            #F8E7B1 100%
+            #FCEEF1 0%,
+            #FFF5E7 48%,
+            #F0EAF6 100%
         );
 }
 
 .hero-content {
-    max-width: 720px;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+
     position: relative;
     z-index: 2;
 }
@@ -188,18 +191,21 @@ h2 em {
 }
 
 .hero-description {
-    max-width: 510px;
-    margin-top: 30px;
+    max-width: 590px;
+    margin: 28px auto 0;
 
-    color: #77717A;
+    color: var(--muted);
     font-size: 14px;
     line-height: 1.9;
 }
 
 .hero-info {
     display: flex;
+    justify-content: center;
+    align-items: center;
     flex-wrap: wrap;
     gap: 25px;
+
     margin-top: 32px;
 }
 
@@ -213,7 +219,9 @@ h2 em {
 .hero-actions {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 22px;
+
     margin-top: 38px;
     flex-wrap: wrap;
 }
@@ -247,8 +255,8 @@ h2 em {
 }
 
 .secondary-button:hover {
-    color: var(--gold);
-    border-color: var(--gold);
+    color: #B17B9C;
+    border-color: var(--pink);
 }
 
 
@@ -259,28 +267,29 @@ h2 em {
     top: 18%;
     right: 15%;
 
-    color: var(--gold);
-    font-size: 65px;
+    color: #B99A51;
+    font-size: 48px;
 
     animation: float 5s ease-in-out infinite;
     pointer-events: none;
 }
 
 .hero-decoration.second {
-    top: 60%;
-    right: 8%;
+    top: 65%;
+    right: 10%;
 
-    color: var(--pink);
-    font-size: 75px;
+    color: #D995B5;
+    font-size: 55px;
 
     animation-delay: 1s;
 }
 
 .hero-decoration.third {
-    top: 78%;
-    right: 35%;
+    top: 72%;
+    left: 13%;
+    right: auto;
 
-    color: var(--lavender);
+    color: #9274AD;
     font-size: 35px;
 
     animation-delay: 2s;
@@ -288,7 +297,7 @@ h2 em {
 
 
 /* =========================================
-   GENERAL SECTION
+   GENERAL SECTIONS
 ========================================= */
 
 .section-padding {
@@ -299,7 +308,6 @@ h2 em {
     font-family: var(--mono);
     font-size: 10px;
     letter-spacing: 2px;
-
     color: var(--deep-purple);
 
     padding-bottom: 18px;
@@ -312,13 +320,12 @@ h2 em {
 ========================================= */
 
 .about {
-    background: #F7F1E8;
+    background: #F8F2EB;
 }
 
 .about-layout {
     display: grid;
     grid-template-columns: 0.8fr 1.2fr;
-
     align-items: center;
     gap: 85px;
 
@@ -326,9 +333,8 @@ h2 em {
 }
 
 .about-photo {
-    background: #F0E4C9;
+    background: #F2E6E8;
     padding: 12px;
-
     transform: rotate(-2deg);
 }
 
@@ -338,7 +344,7 @@ h2 em {
     background:
         linear-gradient(
             145deg,
-            #F8E7B1,
+            #F8E7D0,
             #E9DDF0
         );
 
@@ -352,7 +358,7 @@ h2 em {
 
 .photo-placeholder span {
     font-size: 55px;
-    color: var(--gold);
+    color: #C69C72;
 }
 
 .photo-placeholder p {
@@ -364,10 +370,8 @@ h2 em {
 .projects h2 {
     font-family: var(--serif);
     font-size: clamp(48px, 6vw, 75px);
-
     line-height: 1.1;
     font-weight: 500;
-
     margin-bottom: 25px;
 }
 
@@ -380,8 +384,8 @@ h2 em {
 .profile-details {
     display: grid;
     grid-template-columns: 1fr 1fr;
-
     gap: 28px;
+
     margin-top: 40px;
 }
 
@@ -414,7 +418,6 @@ h2 em {
 
     margin-top: 60px;
     margin-bottom: 55px;
-
     gap: 20px;
 }
 
@@ -431,7 +434,6 @@ h2 em {
     font-family: var(--mono);
     font-size: 9px;
     letter-spacing: 1px;
-
     color: var(--deep-purple);
     padding-bottom: 15px;
 }
@@ -448,20 +450,19 @@ h2 em {
     text-align: center;
     padding: 90px 25px;
 
-    background: #F7F1E8;
+    background: #F8F2EB;
     border: 1px solid rgba(112, 81, 141, 0.15);
 }
 
 .empty-project span {
     font-size: 35px;
-    color: var(--gold);
+    color: #B99A51;
 }
 
 .empty-project h3 {
     font-family: var(--serif);
     font-size: 32px;
     font-weight: 500;
-
     margin: 15px 0 8px;
 }
 
@@ -477,14 +478,14 @@ h2 em {
 
 .footer {
     padding: 80px 10% 30px;
-
     text-align: center;
 
     background:
         linear-gradient(
             120deg,
-            #F5EBDD,
-            #EEE5F1
+            #F8E9E9,
+            #F6EEDC,
+            #EEE7F4
         );
 
     position: relative;
@@ -494,7 +495,6 @@ h2 em {
 .footer h2 {
     font-family: var(--serif);
     font-size: clamp(35px, 5vw, 55px);
-
     font-weight: 500;
     color: var(--dark);
 }
@@ -510,7 +510,7 @@ h2 em {
 }
 
 .footer-decoration {
-    color: var(--gold);
+    color: #B99A51;
     font-size: 35px;
     margin-bottom: 15px;
 }
@@ -551,7 +551,7 @@ h2 em {
 
 
 /* =========================================
-   RESPONSIVE DESIGN
+   TABLET
 ========================================= */
 
 @media (max-width: 850px) {
@@ -569,8 +569,8 @@ h2 em {
     }
 
     .hero {
-        padding: 100px 7%;
-        min-height: 600px;
+        min-height: 620px;
+        padding: 90px 7%;
     }
 
     .section-padding {
@@ -580,12 +580,12 @@ h2 em {
     .about-layout {
         gap: 45px;
     }
-
-    .hero-decoration {
-        right: 8%;
-    }
 }
 
+
+/* =========================================
+   MOBILE
+========================================= */
 
 @media (max-width: 600px) {
 
@@ -609,12 +609,11 @@ h2 em {
 
     .hero {
         min-height: 620px;
-        padding: 90px 7%;
-        align-items: center;
+        padding: 85px 7%;
     }
 
     .hero h1 {
-        font-size: clamp(53px, 13vw, 75px);
+        font-size: clamp(48px, 12vw, 68px);
     }
 
     .hero-description {
@@ -623,25 +622,29 @@ h2 em {
 
     .hero-info {
         flex-direction: column;
-        gap: 10px;
+        gap: 12px;
+    }
+
+    .hero-actions {
+        gap: 18px;
     }
 
     .hero-decoration {
         top: 8%;
         right: 8%;
-        font-size: 42px;
+        font-size: 35px;
     }
 
     .hero-decoration.second {
-        top: 78%;
+        top: 82%;
         right: 7%;
-        font-size: 52px;
+        font-size: 42px;
     }
 
     .hero-decoration.third {
         top: 88%;
-        right: 35%;
-        font-size: 28px;
+        left: 8%;
+        font-size: 27px;
     }
 
     .section-padding {
@@ -687,7 +690,9 @@ h2 em {
 }
 
 
-/* ACCESSIBILITY */
+/* =========================================
+   ACCESSIBILITY
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -698,120 +703,4 @@ h2 em {
         animation-duration: 0.01ms !important;
         transition-duration: 0.01ms !important;
     }
-}
-
-
-/* =========================================
-   HERO — CENTERED LAYOUT
-========================================= */
-
-.hero {
-    justify-content: center;
-    text-align: center;
-    min-height: 680px;
-    padding: 100px 7%;
-}
-
-.hero-content {
-    width: 100%;
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-.hero h1 {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.hero-description {
-    max-width: 600px;
-    margin: 28px auto 0;
-}
-
-.hero-info {
-    justify-content: center;
-    gap: 25px;
-}
-
-.hero-actions {
-    justify-content: center;
-}
-
-.hero-decoration {
-    top: 17%;
-    right: 17%;
-}
-
-.hero-decoration.second {
-    top: 68%;
-    right: 13%;
-}
-
-.hero-decoration.third {
-    top: 75%;
-    right: auto;
-    left: 15%;
-}
-
-/* Mobile */
-@media (max-width: 600px) {
-    .hero {
-        min-height: 620px;
-        padding: 85px 7%;
-    }
-
-    .hero h1 {
-        font-size: clamp(48px, 12vw, 68px);
-    }
-
-    .hero-info {
-        align-items: center;
-        gap: 12px;
-    }
-
-    .hero-actions {
-        gap: 18px;
-    }
-}
-
-/* =========================================
-   HERO — BALANCED PASTEL GRADIENT
-========================================= */
-
-.hero {
-    background:
-        radial-gradient(
-            ellipse at 15% 20%,
-            rgba(233, 169, 197, 0.42),
-            transparent 48%
-        ),
-        radial-gradient(
-            ellipse at 85% 18%,
-            rgba(248, 231, 165, 0.48),
-            transparent 48%
-        ),
-        radial-gradient(
-            ellipse at 55% 100%,
-            rgba(165, 138, 191, 0.38),
-            transparent 52%
-        ),
-        linear-gradient(
-            120deg,
-            #FCEEF0 0%,
-            #FFF5DF 48%,
-            #F0E8F5 100%
-        );
-}
-
-/* Warna dekorasi */
-.hero-decoration {
-    color: #C6A34D;
-}
-
-.hero-decoration.second {
-    color: #D995B5;
-}
-
-.hero-decoration.third {
-    color: #9274AD;
 }
